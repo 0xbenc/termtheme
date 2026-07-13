@@ -1,6 +1,6 @@
 module github.com/0xbenc/termtheme
 
-go 1.26.3
+go 1.26.5
 
 require github.com/charmbracelet/x/ansi v0.11.7
 
